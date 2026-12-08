@@ -39,6 +39,21 @@ Working versions of methods I have run in real companies.
 <a href="https://github.com/abbastahzib-web/eu-sovereign-career-crm"><img src="assets/card-eu-sovereign-career-crm.svg" alt="EU Sovereign Career CRM" width="49%"></a>
 </p>
 
+## Worth following
+
+Open source projects I keep an eye on, because they show where my markets are heading.
+
+| Area | Project | Why I follow it |
+|:--|:--|:--|
+| AI | [huggingface/transformers](https://github.com/huggingface/transformers) | The default way open models reach production. When a founder says "we fine tuned a model", this is usually what sits underneath. |
+| AI | [mistralai/mistral-common](https://github.com/mistralai/mistral-common) | Europe's leading model company, and a good read on how an EU AI player packages its open stack for developers. |
+| Robotics | [huggingface/lerobot](https://github.com/huggingface/lerobot) | Open source robotics with real community pull. A clear signal of where physical AI is moving from lab to product. |
+| Quantum | [Qiskit/qiskit](https://github.com/Qiskit/qiskit) | The most widely used quantum SDK. What gets built on it tells me which quantum use cases are getting close to a buyer. |
+| Sovereign cloud | [SovereignCloudStack/standards](https://github.com/SovereignCloudStack/standards) | The open standards behind interoperable European cloud. Relevant to every deal where data residency decides the outcome. |
+| Sovereign cloud | [nextcloud/server](https://github.com/nextcloud/server) | Proof that a European open source company can win public sector and enterprise accounts against US incumbents. |
+| GTM tooling | [twentyhq/twenty](https://github.com/twentyhq/twenty) | An open source CRM built in Paris, and a live case study in product led go to market for a crowded category. |
+| Climate tech | [protontypes/open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) | The best map I know of open source climate and sustainability work, including many early stage companies. |
+
 ## How I work
 
 * Wedge first. Open accounts with a narrow offer one person can approve, then expand.
