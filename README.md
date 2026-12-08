@@ -1,6 +1,6 @@
-# Abbas Tahzib
+<img src="assets/profile-banner.svg" alt="Abbas Tahzib. Commercial leader for early stage tech. ICP, GTM, international scale." width="100%">
 
-**Commercial leader for early stage technology companies. I help founders find the customer they should be selling to, and then build the revenue engine around that customer.**
+**I help founders find the customer they should be selling to, and then build the revenue engine around that customer.**
 
 Rotterdam, Netherlands · Working across Europe and the US · [LinkedIn](https://www.linkedin.com/in/abbastahzib)
 
@@ -28,12 +28,16 @@ Earlier: AOL Ventures, JumpTap, KPN and Orange.
 
 ## Open source work
 
-| Repository | What it is |
-|:--|:--|
-| [**ICP and GTM Diagnostic**](https://github.com/abbastahzib-web/icp-gtm-diagnostic) | The half day method I use with founders to narrow a wide ICP to one segment, one buyer and one wedge offer, with a scorer that runs in the browser. |
-| [**Opportunity Fit Scorer**](https://github.com/abbastahzib-web/opportunity-fit-scorer) | A small command line tool that sorts roles, deals or engagements into hot, warm, cold, review or skip from a written rubric of must haves, deal breakers and risks. |
-| [**Partner Channel Playbook**](https://github.com/abbastahzib-web/partner-channel-playbook) | How to build a reseller channel that carries real revenue, based on the network that delivered 30 to 40% of TVBeat's revenue. |
-| [**EU Sovereign Career CRM**](https://github.com/abbastahzib-web/eu-sovereign-career-crm) | A pipeline CRM that keeps every byte of contact data on one EU hosted server, with no US cloud dependency. |
+Working versions of methods I have run in real companies.
+
+<p>
+<a href="https://github.com/abbastahzib-web/icp-gtm-diagnostic"><img src="assets/card-icp-gtm-diagnostic.svg" alt="ICP and GTM Diagnostic" width="49%"></a>
+<a href="https://github.com/abbastahzib-web/opportunity-fit-scorer"><img src="assets/card-opportunity-fit-scorer.svg" alt="Opportunity Fit Scorer" width="49%"></a>
+</p>
+<p>
+<a href="https://github.com/abbastahzib-web/partner-channel-playbook"><img src="assets/card-partner-channel-playbook.svg" alt="Partner Channel Playbook" width="49%"></a>
+<a href="https://github.com/abbastahzib-web/eu-sovereign-career-crm"><img src="assets/card-eu-sovereign-career-crm.svg" alt="EU Sovereign Career CRM" width="49%"></a>
+</p>
 
 ## How I work
 
