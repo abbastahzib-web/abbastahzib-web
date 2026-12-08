@@ -1,8 +1,8 @@
-<img src="assets/profile-banner.svg" alt="Abbas Tahzib. Commercial leader for early stage tech. ICP, GTM, international scale." width="100%">
+<img src="assets/profile-banner.svg" alt="Abbas David Tahzib. Commercial leader for early stage tech. ICP, GTM, international scale." width="100%">
 
-**I help founders find the customer they should be selling to, and then build the revenue engine around that customer.**
+### I help founders find the customer they should be selling to, and then build the revenue engine around that customer.
 
-Rotterdam, Netherlands · Working across Europe and the US · [LinkedIn](https://www.linkedin.com/in/abbastahzib)
+<sub>Rotterdam, Netherlands &nbsp;·&nbsp; Working across Europe and the US &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abbastahzib)</sub>
 
 I have spent two decades building revenue for technology companies, mostly from a standing start: first commercial hire, first international hire, first sales team in a new market. Today I run NoMi, an advisory practice for emerging tech companies, where I work as interim CRO or commercial lead and advise founders and boards on ICP, go to market, pricing and partner channels.
 
@@ -12,11 +12,11 @@ I also build the tools I use. The repositories below are working versions of met
 
 | Company | Role | What happened |
 |:--|:--|:--|
-| **TVBeat** | CRO, then CEO (2016 to 2026) | Took a near insolvent SaaS business from about $500K to $25M+ ARR. Closed a $20M AI SaaS contract, the largest in company history. Grew the team from 17 to 150+ across the US, EMEA and MENA. 95% customer retention. |
-| **VideoAmp** | Head of Global Commercial Development (2014 to 2016) | First international hire. Built the European business from zero and tripled revenue from $3M to $9M in under two years. |
-| **Exponential Interactive** | SVP International (2011 to 2014) | Built the international video business from zero to $25M revenue across 22 markets in under two years, run through 15 country managers. |
+| **TVBeat** | CRO, then CEO (2016 to 2026) | Took a near insolvent SaaS business from about **$500K to $25M+ ARR**. Closed a **$20M AI SaaS contract**, the largest in company history. Grew the team from **17 to 150+** across the US, EMEA and MENA. **95% customer retention**. |
+| **VideoAmp** | Head of Global Commercial Development (2014 to 2016) | First international hire. Built the European business from zero and **tripled revenue from $3M to $9M** in under two years. |
+| **Exponential Interactive** | SVP International (2011 to 2014) | Built the international video business from zero to **$25M revenue across 22 markets** in under two years, run through 15 country managers. |
 
-Earlier: AOL Ventures, JumpTap, KPN and Orange.
+<sub>Earlier: AOL Ventures, JumpTap, KPN and Orange.</sub>
 
 ## Where I help
 
@@ -43,6 +43,11 @@ Working versions of methods I have run in real companies.
 
 Open source projects I keep an eye on, because they show where my markets are heading.
 
+<details>
+<summary>The projects I follow, by area</summary>
+
+<br>
+
 | Area | Project | Why I follow it |
 |:--|:--|:--|
 | AI | [huggingface/transformers](https://github.com/huggingface/transformers) | The default way open models reach production. When a founder says "we fine tuned a model", this is usually what sits underneath. |
@@ -54,12 +59,14 @@ Open source projects I keep an eye on, because they show where my markets are he
 | GTM tooling | [twentyhq/twenty](https://github.com/twentyhq/twenty) | An open source CRM built in Paris, and a live case study in product led go to market for a crowded category. |
 | Climate tech | [protontypes/open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) | The best map I know of open source climate and sustainability work, including many early stage companies. |
 
+</details>
+
 ## How I work
 
-* Wedge first. Open accounts with a narrow offer one person can approve, then expand.
-* Write the ICP down and enforce it in qualification, so the pipeline stops filling with deals that look good and never close.
-* Own the executive relationship and the deal strategy, and bring in engineers and solution architects when technical buyers need depth.
-* Partners are a revenue line, not a logo page. Each one gets a territory, a target client type and a defined scope.
+* **Wedge first.** Open accounts with a narrow offer one person can approve, then expand.
+* **Write the ICP down** and enforce it in qualification, so the pipeline stops filling with deals that look good and never close.
+* **Own the executive relationship** and the deal strategy, and bring in engineers and solution architects when technical buyers need depth.
+* **Partners are a revenue line**, not a logo page. Each one gets a territory, a target client type and a defined scope.
 
 ## Get in touch
 
